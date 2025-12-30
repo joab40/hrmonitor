@@ -8,3 +8,8 @@ __pycache__/
 *.pyc
 
 *.csv
+venv310/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,5 +1,6 @@
 # hrmonitor
 
+
 Ett lokalt (offline) HR-monitorverktyg för BLE-pulssensorer med ett enkelt “dashboard”-GUI.
 Byggt för att kunna användas vid träning/coachning (t.ex. flera simmare samtidigt) där man vill se puls live och kunna återansluta stabilt när en sensor går ur räckhåll.
 
